@@ -23,7 +23,7 @@
     <a href="https://github.com/sangameshk357-lang">
       sangameshk357-lang
     </a>
-    <li>📫 How to reach me sangameshk357@gmail.com
+    <li>📫 How to reach me: sangameshk357@gmail.com
     </li>
   </li>
 </ul>
